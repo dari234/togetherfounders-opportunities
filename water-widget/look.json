@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "glasses of water drunk today vs a daily goal, add a glass, undo, past days", "asked": "", "theme": false, "build": "water", "things": ["glass", "water bottle with ml marks", "droplet", "tide gauge", "measuring jug", "rain"],
+"ideas": [
+ {"name": "Rising glass", "body": "a tall glass shape whose water level rises with the count, blue water on white", "holds": "water height = share of goal, number beside it", "detail": "no shine, no bubbles", "own": true, "ground": "#F4F9FF #1E88E5 #0B3D6E #E3F0FD, dark #0A1A2B", "type": "rounded", "rows": "7 day bars under the glass in large", "fit": 5, "calm": false},
+ {"name": "Bottle marks", "body": "a bottle outline with ml ticks, filled to the level", "holds": "tick marks = ml, fill = drunk", "detail": "no cap detail", "own": true, "ground": "#E8F7F6 #0F8C84 #063D3A, dark #0B1F1E", "type": "rounded", "rows": "day bars", "fit": 4, "calm": false},
+ {"name": "Drop row", "body": "a row of 8 droplets, filled ones for each glass", "holds": "each drop = one glass", "detail": "no faces", "own": true, "ground": "#0D47A1 #64B5F6 #FFFFFF, dark #061F45", "type": "default", "rows": "drops grid", "fit": 4, "calm": false},
+ {"name": "Plain count", "body": "white card, big number, thin blue progress ring", "holds": "ring = share of goal", "detail": "no object", "own": false, "ground": "#FFFFFF #1C1C1E #2F80ED, dark #111214", "type": "default", "rows": "bars", "fit": 4, "calm": true}
+]}
